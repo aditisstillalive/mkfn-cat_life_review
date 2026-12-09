@@ -20,7 +20,8 @@ Pick: 5 - one reading, laugh first, then the quiet worry.
 """
 import os
 
-TEXT = "Two stars. You knead that phone for an hour every night and it has never once purred back."
+# Pass 2: end on the cat's own word so the laugh lands where the sentence stops.
+TEXT = "Two stars: you knead that phone every night and it has never once purred."
 LIMIT = 199
 
 
