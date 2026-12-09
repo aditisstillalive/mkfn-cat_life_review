@@ -20,8 +20,17 @@ Pick: 5 - one reading, laugh first, then the quiet worry.
 """
 import os
 
-# Pass 2: end on the cat's own word so the laugh lands where the sentence stops.
-TEXT = "Two stars: you knead that phone every night and it has never once purred."
+# Pass 3 (review): the phone line missed the brief's life choices. Redrafted
+# under 120 chars, aimed at career, hours, money and relationships:
+#  1. One star: you leave at dawn for money, come home with no fish, and still won't sit in the box.
+#  2. Two stars: you work ten hours for money you spend on me, so honestly, the career is fine.
+#  3. One star: you hunt all day somewhere that feeds you nothing, then come home and feed me.
+#  4. Two stars: you skip sleep all week so a boss can pet you once a year.
+#  5. Three stars: you keep dating people who never knock anything off your table, and call that boring.
+#  6. One star: you trade every daylight hour for money and have never once spent it on a sunbeam.
+# Pick: 4 - career and hours judged by a cat's two priorities (sleep, being
+# petted); the turn lands on "once a year", the laugh first and the worry after.
+TEXT = "Two stars: you skip sleep all week so a boss can pet you once a year."
 LIMIT = 199
 
 
